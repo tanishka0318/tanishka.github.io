@@ -4,12 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>my profile</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+text-align:center;
+background-color: black;
+margin:0;padding:20px;
+}
 </head>
 <body>
 <h1>hello,I'm tanishka!</h1>
 <p>
-welcome to my profile website
-i am from bca programme from bennett university
+welcome to my profile website!<br>
+i am from bca programme from bennett university.<br>
+i love coding,learning new skills,and building creative projects.
 </p>
 </body>
 </html>
